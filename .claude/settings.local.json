@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"if \\(Test-Path ''C:\\\\Users\\\\2479707\\\\Desktop\\\\mediconnect_backend_fixed.zip''\\) { Write-Host ''EXISTS''; \\(Get-Item ''C:\\\\Users\\\\2479707\\\\Desktop\\\\mediconnect_backend_fixed.zip''\\).Length } else { Write-Host ''NOT FOUND'' }\")",
+      "Bash(powershell -Command \"Get-ChildItem -Path ''C:\\\\Users\\\\2479707\\\\Desktop\\\\mediconnect'' -Recurse -Filter ''*.java'' | Where-Object { $_Name -like ''*Application*'' }\")",
+      "Bash(powershell -Command \"Compress-Archive -Path ''C:\\\\Users\\\\2479707\\\\Desktop\\\\mediconnect\\\\backend'' -DestinationPath ''C:\\\\Users\\\\2479707\\\\Desktop\\\\mediconnect_backend_fixed.zip'' -Force; Write-Host ''Done''; \\(Get-Item ''C:\\\\Users\\\\2479707\\\\Desktop\\\\mediconnect_backend_fixed.zip''\\).Length\")"
+    ]
+  }
+}
